@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Informasi UV - UV Index Sumatera Utara</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS UTAMA -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- CSS INFORMASI UV -->
+    <link rel="stylesheet" href="../css/informasi_uv.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="main-header">
+
+        <div class="header-container">
+
+
+            <!-- LOGO + NAMA WEBSITE -->
+
+            <a href="../index.html" class="brand">
+
+                <img
+                    src="../assets/logo/logo-bmkg.png"
+                    alt="Logo BMKG"
+                    class="brand-logo"
+                >
+
+                <div class="brand-text">
+
+                    <span class="brand-title">
+                        UV INDEX
+                    </span>
+
+                    <span class="brand-subtitle">
+                        SUMATERA UTARA
+                    </span>
+
+                </div>
+
+            </a>
+
+            <button
+    type="button"
+    class="mobile-menu-button"
+    id="mobile-menu-button"
+    aria-label="Buka menu"
+    aria-expanded="false"
+>
+    ☰
+</button>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="main-nav">
+
+
+                <!-- BERANDA -->
+
+                <a
+                    href="../index.html"
+                    class="nav-link"
+                >
+                    Beranda
+                </a>
+
+
+                <!-- PETA UV -->
+
+                <a
+                    href="peta_uv.html"
+                    class="nav-link"
+                >
+                    Peta UV
+                </a>
+
+
+                <!-- INFORMASI UV -->
+
+                <div class="nav-dropdown">
+
+                    <button
+                        type="button"
+                        class="nav-link dropdown-toggle active"
+                    >
+
+                        Informasi UV
+
+                        <span class="dropdown-icon">
+                            ▾
+                        </span>
+
+                    </button>
+
+
+                    <div class="dropdown-menu">
+
+                        <a href="#apa-itu-uv">
+                            Apa Itu UV?
+                        </a>
+
+                        <a href="#indeks-uv">
+                            Indeks UV
+                        </a>
+
+                        <a href="#kategori-uv">
+                            Kategori UV
+                        </a>
+
+                        <a href="#dampak-uv">
+                            Dampak Paparan UV
+                        </a>
+
+                        <a href="#perlindungan">
+                            Tips Perlindungan
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROFIL -->
+
+                <div class="nav-dropdown">
+
+                    <button
+                        type="button"
+                        class="nav-link dropdown-toggle"
+                    >
+
+                        Profil
+
+                        <span class="dropdown-icon">
+                            ▾
+                        </span>
+
+                    </button>
+
+
+                    <div class="dropdown-menu">
+
+                        <a href="profil.html#tentang-sistem">
+                            Tentang Sistem
+                        </a>
+
+                        <a href="profil.html#tujuan">
+                            Tujuan
+                        </a>
+
+                        <a href="profil.html#sumber-data">
+                            Sumber Data
+                        </a>
+
+                        <a href="profil.html#metodologi">
+                            Metodologi
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SEARCH -->
+
+            <div class="header-search">
+
+                <span class="search-icon">
+                    ⌕
+                </span>
+
+                <input
+                    type="text"
+                    id="city-search"
+                    placeholder="Cari kota..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="uv-information-page">
+
+
+        <!-- =================================================
+             HERO INFORMASI UV
+        ================================================== -->
+
+        <section class="uv-info-hero">
+
+            <div class="section-container">
+
+                <span class="section-label">
+                    INFORMASI UV
+                </span>
+
+                <h1>
+                    Mengenal Indeks
+                    <span>Ultraviolet</span>
+                </h1>
+
+                <p>
+                    Kenali radiasi ultraviolet, pahami tingkat
+                    indeks UV, dampaknya terhadap kesehatan,
+                    serta langkah perlindungan yang dapat dilakukan
+                    dalam aktivitas sehari-hari.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             APA ITU UV
+        ================================================== -->
+
+        <section
+            class="uv-info-section uv-about-section"
+            id="apa-itu-uv"
+        >
+
+            <div class="section-container">
+
+                <div class="uv-about-card">
+
+
+                    <!-- TEKS -->
+
+                    <div class="uv-about-text">
+
+                        <span class="section-label">
+                            APA ITU UV?
+                        </span>
+
+                        <h2>
+                            Mengenal Radiasi
+                            <span>Ultraviolet</span>
+                        </h2>
+
+                        <div class="uv-about-line"></div>
+
+                        <p>
+                            Radiasi ultraviolet atau UV merupakan
+                            bagian dari radiasi elektromagnetik yang
+                            berasal dari matahari. Radiasi UV tidak
+                            dapat dilihat maupun dirasakan secara
+                            langsung oleh mata manusia.
+                        </p>
+
+                        <p>
+                            Spektrum ultraviolet berada pada panjang
+                            gelombang 100–400 nanometer dan terbagi
+                            menjadi tiga kelompok utama, yaitu UVA,
+                            UVB, dan UVC.
+                        </p>
+
+
+                        <!-- HIGHLIGHT -->
+
+                        <div class="uv-about-highlight">
+
+                            <div class="uv-highlight-icon">
+                                ☀
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    UVA • UVB • UVC
+                                </h3>
+
+                                <p>
+                                    Ketiganya memiliki panjang gelombang
+                                    dan karakteristik yang berbeda.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- SOURCE -->
+
+                        <div class="uv-source">
+
+                            <span>
+                                Sumber:
+                            </span>
+
+                            <a
+                                href="https://www.who.int/health-topics/ultraviolet-radiation"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                WHO – Ultraviolet Radiation
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- GAMBAR -->
+
+                    <div class="uv-about-image">
+
+                        <img
+                            src="../assets/images/uv-radiation.png"
+                            alt="Ilustrasi radiasi ultraviolet dari matahari"
+                        >
+
+                        <div class="uv-image-caption">
+
+                            <span class="caption-icon">
+                                ☀
+                            </span>
+
+                            <div>
+
+                                <strong>
+                                    Radiasi Ultraviolet
+                                </strong>
+
+                                <span>
+                                    UVA • UVB • UVC
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             INDEKS UV
+        ================================================== -->
+
+        <section
+            class="uv-info-section uv-index-section"
+            id="indeks-uv"
+        >
+
+            <div class="section-container">
+
+                <div class="uv-info-heading">
+
+                    <span class="section-label">
+                        INDEKS UV
+                    </span>
+
+                    <h2>
+                        Apa Itu Indeks UV?
+                    </h2>
+
+                    <p>
+                        Indeks UV digunakan untuk menunjukkan tingkat
+                        radiasi ultraviolet di permukaan bumi.
+                        Semakin tinggi nilainya, semakin besar
+                        potensi risiko akibat paparan UV.
+                    </p>
+
+                </div>
+
+
+                <!-- UV SCALE -->
+
+                <div class="uv-scale-card">
+
+                    <div class="uv-scale-header">
+
+                        <div>
+
+                            <strong>
+                                Skala Indeks UV
+                            </strong>
+
+                            <span>
+                                Semakin tinggi nilai, semakin besar
+                                kebutuhan perlindungan.
+                            </span>
+
+                        </div>
+
+                        <span class="uv-scale-symbol">
+                            UV
+                        </span>
+
+                    </div>
+
+
+                    <div class="uv-scale-bar">
+
+                        <div class="uv-scale-segment low">
+                            <strong>0–2</strong>
+                            <span>Rendah</span>
+                        </div>
+
+                        <div class="uv-scale-segment moderate">
+                            <strong>3–5</strong>
+                            <span>Sedang</span>
+                        </div>
+
+                        <div class="uv-scale-segment high">
+                            <strong>6–7</strong>
+                            <span>Tinggi</span>
+                        </div>
+
+                        <div class="uv-scale-segment very-high">
+                            <strong>8–10</strong>
+                            <span>Sangat Tinggi</span>
+                        </div>
+
+                        <div class="uv-scale-segment extreme">
+                            <strong>≥11</strong>
+                            <span>Ekstrem</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="uv-index-warning">
+
+                        <span class="warning-icon">
+                            !
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Perhatikan perlindungan saat UV Index ≥ 3
+                            </strong>
+
+                            <p>
+                                WHO merekomendasikan tindakan perlindungan
+                                terhadap paparan UV ketika indeks UV
+                                mencapai 3 atau lebih.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="uv-source uv-source-center">
+
+                        <span>
+                            Sumber:
+                        </span>
+
+                        <a
+                            href="https://www.who.int/news-room/questions-and-answers/item/radiation-the-ultraviolet-(uv)-index"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            WHO – The Ultraviolet (UV) Index
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             KATEGORI UV
+        ================================================== -->
+
+        <section
+            class="uv-info-section uv-category-section"
+            id="kategori-uv"
+        >
+
+            <div class="section-container">
+
+                <div class="uv-info-heading">
+
+                    <span class="section-label">
+                        KATEGORI UV
+                    </span>
+
+                    <h2>
+                        Memahami Tingkat Indeks UV
+                    </h2>
+
+                    <p>
+                        Nilai indeks UV dikelompokkan ke dalam
+                        beberapa kategori untuk membantu masyarakat
+                        memahami tingkat risiko paparan.
+                    </p>
+
+                </div>
+
+
+                <!-- CATEGORY GRID -->
+
+                <div class="uv-category-grid">
+
+
+                    <!-- RENDAH -->
+
+                    <div class="uv-category-card uv-low-card">
+
+                        <div class="uv-category-color"></div>
+
+                        <div class="uv-category-content">
+
+                            <span class="uv-category-number">
+                                0 – 2
+                            </span>
+
+                            <h3>
+                                Rendah
+                            </h3>
+
+                            <p>
+                                Risiko paparan UV relatif rendah.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- SEDANG -->
+
+                    <div class="uv-category-card uv-moderate-card">
+
+                        <div class="uv-category-color"></div>
+
+                        <div class="uv-category-content">
+
+                            <span class="uv-category-number">
+                                3 – 5
+                            </span>
+
+                            <h3>
+                                Sedang
+                            </h3>
+
+                            <p>
+                                Perlindungan mulai diperlukan,
+                                terutama saat berada di luar ruangan.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- TINGGI -->
+
+                    <div class="uv-category-card uv-high-card">
+
+                        <div class="uv-category-color"></div>
+
+                        <div class="uv-category-content">
+
+                            <span class="uv-category-number">
+                                6 – 7
+                            </span>
+
+                            <h3>
+                                Tinggi
+                            </h3>
+
+                            <p>
+                                Risiko paparan meningkat dan
+                                perlindungan sangat dianjurkan.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- SANGAT TINGGI -->
+
+                    <div class="uv-category-card uv-very-high-card">
+
+                        <div class="uv-category-color"></div>
+
+                        <div class="uv-category-content">
+
+                            <span class="uv-category-number">
+                                8 – 10
+                            </span>
+
+                            <h3>
+                                Sangat Tinggi
+                            </h3>
+
+                            <p>
+                                Perlindungan sangat diperlukan,
+                                terutama pada sekitar tengah hari.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- EKSTREM -->
+
+                    <div class="uv-category-card uv-extreme-card">
+
+                        <div class="uv-category-color"></div>
+
+                        <div class="uv-category-content">
+
+                            <span class="uv-category-number">
+                                ≥ 11
+                            </span>
+
+                            <h3>
+                                Ekstrem
+                            </h3>
+
+                            <p>
+                                Risiko paparan sangat tinggi.
+                                Kurangi paparan langsung terhadap matahari.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="uv-source uv-source-center">
+
+                    <span>
+                        Sumber:
+                    </span>
+
+                    <a
+                        href="https://www.who.int/publications/i/item/9241590076"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        WHO – Global Solar UV Index
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             DAMPAK PAPARAN UV
+        ================================================== -->
+
+        <section
+            class="uv-info-section uv-impact-section"
+            id="dampak-uv"
+        >
+
+            <div class="section-container">
+
+                <div class="uv-impact-card">
+
+
+                    <!-- GAMBAR -->
+
+                    <div class="uv-impact-image">
+
+                        <img
+                            src="../assets/images/uv-health.png"
+                            alt="Ilustrasi dampak paparan ultraviolet terhadap kulit dan mata"
+                        >
+
+                        <div class="impact-image-label">
+                            
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- TEKS -->
+
+                    <div class="uv-impact-text">
+
+                        <span class="section-label">
+                            DAMPAK PAPARAN UV
+                        </span>
+
+                        <h2>
+                            Mengapa Paparan UV
+                            Perlu Diperhatikan?
+                        </h2>
+
+                        <p>
+                            Dalam jumlah yang berlebihan, paparan
+                            ultraviolet dapat memberikan dampak
+                            terhadap kesehatan. Kulit dan mata
+                            termasuk bagian tubuh yang dapat
+                            mengalami kerusakan akibat paparan UV.
+                        </p>
+
+
+                        <div class="uv-impact-list">
+
+
+                            <div class="uv-impact-item">
+
+                                <span class="impact-icon skin">
+                                    ◉
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Kulit
+                                    </strong>
+
+                                    <p>
+                                        Paparan UV berlebihan dapat
+                                        menyebabkan kerusakan kulit
+                                        dan meningkatkan risiko kanker kulit.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="uv-impact-item">
+
+                                <span class="impact-icon eye">
+                                    ◉
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Mata
+                                    </strong>
+
+                                    <p>
+                                        Paparan UV juga berkaitan dengan
+                                        kerusakan mata, termasuk peningkatan
+                                        risiko katarak.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="uv-impact-item">
+
+                                <span class="impact-icon immune">
+                                    +
+                                </span>
+
+                                <div>
+
+                                    <strong>
+                                        Sistem Imun
+                                    </strong>
+
+                                    <p>
+                                        Paparan UV berlebihan dapat
+                                        memengaruhi sistem kekebalan tubuh.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="uv-source">
+
+                            <span>
+                                Sumber:
+                            </span>
+
+                            <a
+                                href="https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                WHO – Ultraviolet Radiation
+                                <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PERLINDUNGAN UV
+        ================================================== -->
+
+        <section
+            class="uv-info-section uv-protection-section"
+            id="perlindungan"
+        >
+
+            <div class="section-container">
+
+                <div class="uv-info-heading center-heading">
+
+                    <span class="section-label">
+                        TIPS PERLINDUNGAN
+                    </span>
+
+                    <h2>
+                        Lindungi Diri dari Paparan UV
+                    </h2>
+
+                    <p>
+                        Beberapa kebiasaan sederhana dapat membantu
+                        mengurangi paparan ultraviolet yang berlebihan.
+                    </p>
+
+                </div>
+
+
+                <!-- PROTECTION GRID -->
+
+                <div class="uv-protection-grid">
+
+
+                    <div class="uv-protection-card">
+
+                        <div class="protection-icon">
+                            🌳
+                        </div>
+
+                        <h3>
+                            Cari Tempat Teduh
+                        </h3>
+
+                        <p>
+                            Kurangi paparan langsung dengan
+                            mencari tempat teduh terutama saat
+                            radiasi UV tinggi.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="uv-protection-card">
+
+                        <div class="protection-icon">
+                            👕
+                        </div>
+
+                        <h3>
+                            Gunakan Pakaian Pelindung
+                        </h3>
+
+                        <p>
+                            Gunakan pakaian yang menutupi kulit
+                            ketika harus berada di luar ruangan.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="uv-protection-card">
+
+                        <div class="protection-icon">
+                            🧢
+                        </div>
+
+                        <h3>
+                            Gunakan Topi
+                        </h3>
+
+                        <p>
+                            Topi bertepi lebar dapat membantu
+                            melindungi kepala, wajah, telinga,
+                            dan leher.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="uv-protection-card">
+
+                        <div class="protection-icon">
+                            🕶️
+                        </div>
+
+                        <h3>
+                            Lindungi Mata
+                        </h3>
+
+                        <p>
+                            Gunakan kacamata hitam yang memberikan
+                            perlindungan terhadap UVA dan UVB.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="uv-protection-card">
+
+                        <div class="protection-icon">
+                            🧴
+                        </div>
+
+                        <h3>
+                            Gunakan Sunscreen
+                        </h3>
+
+                        <p>
+                            Gunakan sunscreen pada bagian kulit
+                            yang tidak tertutup pakaian.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="uv-protection-card">
+
+                        <div class="protection-icon">
+                            ⏰
+                        </div>
+
+                        <h3>
+                            Perhatikan Waktu
+                        </h3>
+
+                        <p>
+                            Batasi waktu berada di bawah sinar
+                            matahari ketika UV sedang tinggi.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="uv-protection-note">
+
+                    <span class="protection-note-icon">
+                        ✓
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Gunakan Indeks UV sebagai panduan
+                        </strong>
+
+                        <p>
+                            Semakin tinggi nilai UV Index,
+                            semakin penting tindakan perlindungan
+                            terhadap paparan ultraviolet.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="uv-source uv-source-center">
+
+                    <span>
+                        Sumber:
+                    </span>
+
+                    <a
+                        href="https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        WHO – Ultraviolet Radiation
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="main-footer">
+
+
+        <div class="footer-container">
+
+
+            <div class="footer-brand">
+
+                <strong>
+                    UV Index Sumatera Utara
+                </strong>
+
+                <p>
+
+                    Sistem informasi dan visualisasi
+                    indeks ultraviolet wilayah Sumatera Utara.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Beranda
+                </a>
+
+                <a href="pages/peta_uv.html">
+                    Peta UV
+                </a>
+
+                <a href="pages/informasi_uv.html">
+                    Informasi UV
+                </a>
+
+                <a href="pages/profil.html">
+                    Profil
+                </a>
+
+            </div>
+
+            <div class="footer-social">
+
+    <h4>Media Sosial</h4>
+
+    <div class="footer-social-icons">
+
+        <a
+            href="https://youtube.com/@staklimsumut?si=hMOFY594VXYpDjOr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+        >
+            <i class="bi bi-youtube"></i>
+        </a>
+
+        <a
+            href="https://www.facebook.com/share/1Daaansndo/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+        >
+            <i class="bi bi-facebook"></i>
+        </a>
+
+        <a
+            href="https://www.instagram.com/infoiklimsumut?igsi=M2hiNHd6N21xYXo2"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+        >
+            <i class="bi bi-instagram"></i>
+        </a>
+
+        <a
+            href="https://www.tiktok.com/@infoiklimsumut?_r=1&_t=ZS-99DlrnK4UvE"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+        >
+            <i class="bi bi-tiktok"></i>
+        </a>
+
+        <a
+            href="https://wa.me/6281361066183"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+        >
+            <i class="bi bi-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+            
+
+            <div class="footer-copy">
+
+                Stasiun Klimatologi Sumatera Utara. Hak Cipta Dilindungi © 2026
+
+            </div>
+
+
+        </div>
+
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/main.js"></script>
+
+
+</body>
+
+</html>

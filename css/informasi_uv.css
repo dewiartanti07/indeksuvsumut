@@ -1,0 +1,1631 @@
+/* =========================================================
+   INFORMASI UV
+   CSS KHUSUS HALAMAN informasi_uv.html
+
+   HEADER DAN FOOTER
+   Tetap menggunakan style.css
+========================================================= */
+
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+.uv-information-page {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    background: #f7fbfd;
+
+    color: #123b59;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.uv-info-hero {
+
+    width: 100%;
+
+    padding: 75px 0 70px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #f2faff 100%
+        );
+
+    border-bottom: 1px solid #e5eef3;
+}
+
+
+.uv-info-hero .section-container {
+
+    max-width: 1180px;
+
+    margin: 0 auto;
+
+    width: 92%;
+}
+
+
+.uv-info-hero h1 {
+
+    max-width: 720px;
+
+    margin: 8px 0 18px;
+
+    color: #123b59;
+
+    font-size: 46px;
+
+    line-height: 1.15;
+
+    font-weight: 800;
+}
+
+
+.uv-info-hero h1 span {
+
+    color: #1683bd;
+}
+
+
+.uv-info-hero p {
+
+    max-width: 720px;
+
+    margin: 0;
+
+    color: #637887;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   SECTION UMUM
+========================================================= */
+
+.uv-info-section {
+
+    width: 100%;
+
+    padding: 80px 0;
+}
+
+
+.uv-info-section .section-container {
+
+    width: min(1180px, 92%);
+
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.uv-info-heading {
+
+    max-width: 760px;
+
+    margin-bottom: 42px;
+}
+
+
+.uv-info-heading h2 {
+
+    margin: 8px 0 14px;
+
+    color: #123b59;
+
+    font-size: 34px;
+
+    line-height: 1.25;
+
+    font-weight: 800;
+}
+
+
+.uv-info-heading p {
+
+    margin: 0;
+
+    color: #667d8d;
+
+    font-size: 16px;
+
+    line-height: 1.75;
+}
+
+
+.section-label {
+
+    display: inline-block;
+
+    color: #1683bd;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+   APA ITU UV
+========================================================= */
+
+.uv-about-section {
+
+    background: #f7fbfd;
+}
+
+
+.uv-about-card {
+
+    display: grid;
+
+    grid-template-columns: 0.95fr 1.05fr;
+
+    gap: 55px;
+
+    align-items: center;
+
+    padding: 55px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfeaf1;
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 14px 40px rgba(
+            30,
+            80,
+            110,
+            0.08
+        );
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   TEKS APA ITU UV
+========================================================= */
+
+.uv-about-text {
+
+    padding: 5px 0;
+}
+
+
+.uv-about-text h2 {
+
+    margin: 8px 0 20px;
+
+    color: #123b59;
+
+    font-size: 38px;
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+
+.uv-about-text h2 span {
+
+    display: block;
+
+    color: #1683bd;
+}
+
+
+.uv-about-line {
+
+    width: 65px;
+
+    height: 4px;
+
+    margin-bottom: 25px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #1683bd,
+            #65c7e8
+        );
+}
+
+
+.uv-about-text > p {
+
+    max-width: 560px;
+
+    margin: 0 0 17px;
+
+    color: #607789;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   HIGHLIGHT APA ITU UV
+========================================================= */
+
+.uv-about-highlight {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    margin-top: 27px;
+
+    padding: 18px 20px;
+
+    background: #f3f9fc;
+
+    border: 1px solid #dcecf3;
+
+    border-radius: 16px;
+}
+
+
+.uv-highlight-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 55px;
+
+    height: 55px;
+
+    flex-shrink: 0;
+
+    border-radius: 16px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff4c7,
+            #ffe79a
+        );
+
+    font-size: 27px;
+}
+
+
+.uv-about-highlight h3 {
+
+    margin: 0 0 4px;
+
+    color: #123b59;
+
+    font-size: 16px;
+
+    font-weight: 800;
+}
+
+
+.uv-about-highlight p {
+
+    margin: 0;
+
+    color: #6b8190;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   GAMBAR APA ITU UV
+========================================================= */
+
+.uv-about-image {
+
+    position: relative;
+
+    min-height: 430px;
+
+    overflow: hidden;
+
+    border-radius: 24px;
+
+    background: #dceef7;
+
+    box-shadow:
+        0 12px 30px rgba(
+            20,
+            80,
+            110,
+            0.12
+        );
+}
+
+
+.uv-about-image img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 430px;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition:
+        transform 0.6s ease;
+}
+
+
+.uv-about-image:hover img {
+
+    transform: scale(1.025);
+}
+
+
+/* =========================================================
+   CAPTION GAMBAR
+========================================================= */
+
+.uv-image-caption {
+
+    position: absolute;
+
+    left: 20px;
+
+    right: 20px;
+
+    bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 13px 16px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.94
+        );
+
+    backdrop-filter: blur(8px);
+
+    border: 1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.8
+        );
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 6px 20px rgba(
+            20,
+            60,
+            90,
+            0.12
+        );
+}
+
+
+.caption-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 38px;
+
+    height: 38px;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+
+    background: #fff2c7;
+
+    font-size: 19px;
+}
+
+
+.uv-image-caption strong {
+
+    display: block;
+
+    margin-bottom: 2px;
+
+    color: #123b59;
+
+    font-size: 13px;
+}
+
+
+.uv-image-caption span:not(.caption-icon) {
+
+    display: block;
+
+    color: #718596;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   SOURCE LINK
+========================================================= */
+
+.uv-source {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin-top: 22px;
+
+    color: #8798a5;
+
+    font-size: 12px;
+}
+
+
+.uv-source a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    color: #0877bd;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.uv-source a:hover {
+
+    color: #055f96;
+
+    transform: translateX(2px);
+}
+
+
+.uv-source-center {
+
+    justify-content: center;
+
+    margin-top: 30px;
+}
+
+
+/* =========================================================
+   INDEKS UV
+========================================================= */
+
+.uv-index-section {
+
+    background: #ffffff;
+}
+
+
+.uv-index-content {
+
+    max-width: 850px;
+}
+
+
+.uv-index-content > p {
+
+    color: #607789;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   UV SCALE CARD
+========================================================= */
+
+.uv-scale-card {
+
+    padding: 32px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe8ee;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 10px 30px rgba(
+            30,
+            70,
+            100,
+            0.07
+        );
+}
+
+
+.uv-scale-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+.uv-scale-header strong {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #123b59;
+
+    font-size: 17px;
+}
+
+
+.uv-scale-header span {
+
+    color: #7a8d9a;
+
+    font-size: 13px;
+}
+
+
+.uv-scale-symbol {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 52px;
+
+    height: 52px;
+
+    flex-shrink: 0;
+
+    border-radius: 15px;
+
+    background: #eaf6fc;
+
+    color: #0877bd !important;
+
+    font-size: 17px !important;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   SCALE BAR
+========================================================= */
+
+.uv-scale-bar {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1.4fr
+        1fr
+        1.4fr
+        1fr;
+
+    min-height: 105px;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+}
+
+
+.uv-scale-segment {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 5px;
+
+    color: #ffffff;
+
+    text-align: center;
+}
+
+
+.uv-scale-segment strong {
+
+    font-size: 17px;
+
+    font-weight: 800;
+}
+
+
+.uv-scale-segment span {
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+.uv-scale-segment.low {
+
+    background: #4caf50;
+}
+
+
+.uv-scale-segment.moderate {
+
+    background: #fdd835;
+
+    color: #5f4f00;
+}
+
+
+.uv-scale-segment.high {
+
+    background: #fb8c00;
+}
+
+
+.uv-scale-segment.very-high {
+
+    background: #e53935;
+}
+
+
+.uv-scale-segment.extreme {
+
+    background: #8e24aa;
+}
+
+
+/* =========================================================
+   UV WARNING
+========================================================= */
+
+.uv-index-warning {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    margin-top: 25px;
+
+    padding: 18px 20px;
+
+    background: #fff9e8;
+
+    border: 1px solid #f3df9e;
+
+    border-radius: 15px;
+}
+
+
+.warning-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 32px;
+
+    height: 32px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #f5b400;
+
+    color: #ffffff;
+
+    font-weight: 800;
+}
+
+
+.uv-index-warning strong {
+
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #765900;
+
+    font-size: 14px;
+}
+
+
+.uv-index-warning p {
+
+    margin: 0;
+
+    color: #8a7650;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   KATEGORI UV
+========================================================= */
+
+.uv-category-section {
+
+    background: #f7fbfd;
+}
+
+
+.uv-category-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.uv-category-card {
+
+    position: relative;
+
+    display: flex;
+
+    min-height: 190px;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe8ee;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 7px 22px rgba(
+            20,
+            70,
+            100,
+            0.06
+        );
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.uv-category-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 14px 30px rgba(
+            20,
+            70,
+            100,
+            0.10
+        );
+}
+
+
+.uv-category-color {
+
+    width: 8px;
+
+    flex-shrink: 0;
+}
+
+
+.uv-category-content {
+
+    padding: 25px;
+}
+
+
+.uv-category-number {
+
+    display: inline-block;
+
+    margin-bottom: 9px;
+
+    color: #7a8d9a;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+.uv-category-content h3 {
+
+    margin: 0 0 9px;
+
+    color: #123b59;
+
+    font-size: 20px;
+
+    font-weight: 800;
+}
+
+
+.uv-category-content p {
+
+    margin: 0;
+
+    color: #6c8190;
+
+    font-size: 13px;
+
+    line-height: 1.65;
+}
+
+
+/* COLORS */
+
+.uv-low-card .uv-category-color {
+
+    background: #4caf50;
+}
+
+
+.uv-moderate-card .uv-category-color {
+
+    background: #fdd835;
+}
+
+
+.uv-high-card .uv-category-color {
+
+    background: #fb8c00;
+}
+
+
+.uv-very-high-card .uv-category-color {
+
+    background: #e53935;
+}
+
+
+.uv-extreme-card .uv-category-color {
+
+    background: #8e24aa;
+}
+
+
+/* =========================================================
+   DAMPAK UV
+========================================================= */
+
+.uv-impact-section {
+
+    background: #ffffff;
+}
+
+
+.uv-impact-card {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1fr;
+
+    gap: 55px;
+
+    align-items: center;
+
+    padding: 50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #f4fafd
+        );
+
+    border: 1px solid #dfe9ef;
+
+    border-radius: 28px;
+
+    box-shadow:
+        0 12px 35px rgba(
+            30,
+            80,
+            110,
+            0.07
+        );
+}
+
+
+/* =========================================================
+   GAMBAR DAMPAK
+========================================================= */
+
+.uv-impact-image {
+
+    position: relative;
+
+    min-height: 400px;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    background: #e8f4f9;
+}
+
+
+.uv-impact-image img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 400px;
+
+    object-fit: cover;
+
+    transition:
+        transform 0.5s ease;
+}
+
+
+.uv-impact-image:hover img {
+
+    transform: scale(1.025);
+}
+
+/* =========================================================
+   TEKS DAMPAK
+========================================================= */
+
+.uv-impact-text h2 {
+
+    margin: 8px 0 17px;
+
+    color: #123b59;
+
+    font-size: 34px;
+
+    line-height: 1.25;
+
+    font-weight: 800;
+}
+
+
+.uv-impact-text > p {
+
+    margin: 0;
+
+    color: #607789;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   IMPACT LIST
+========================================================= */
+
+.uv-impact-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+
+.uv-impact-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    padding: 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #e1ebf0;
+
+    border-radius: 14px;
+}
+
+
+.impact-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 40px;
+
+    height: 40px;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+
+    font-size: 16px;
+
+    font-weight: 800;
+}
+
+
+.impact-icon.skin {
+
+    background: #fff0e7;
+
+    color: #e96d1f;
+}
+
+
+.impact-icon.eye {
+
+    background: #eaf5fc;
+
+    color: #1683bd;
+}
+
+
+.impact-icon.immune {
+
+    background: #f3eafb;
+
+    color: #8e24aa;
+}
+
+
+.uv-impact-item strong {
+
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #123b59;
+
+    font-size: 14px;
+}
+
+
+.uv-impact-item p {
+
+    margin: 0;
+
+    color: #718592;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   PERLINDUNGAN
+========================================================= */
+
+.uv-protection-section {
+
+    background: #f7fbfd;
+}
+
+
+.center-heading {
+
+    max-width: 700px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    text-align: center;
+}
+
+
+.uv-protection-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.uv-protection-card {
+
+    padding: 28px 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe8ee;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow:
+        0 7px 22px rgba(
+            20,
+            70,
+            100,
+            0.05
+        );
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.uv-protection-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 14px 28px rgba(
+            20,
+            70,
+            100,
+            0.09
+        );
+}
+
+
+.protection-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 62px;
+
+    height: 62px;
+
+    margin: 0 auto 16px;
+
+    border-radius: 18px;
+
+    background: #eaf6fc;
+
+    font-size: 28px;
+}
+
+
+.uv-protection-card h3 {
+
+    margin: 0 0 9px;
+
+    color: #123b59;
+
+    font-size: 17px;
+
+    font-weight: 800;
+}
+
+
+.uv-protection-card p {
+
+    margin: 0;
+
+    color: #708491;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   PROTECTION NOTE
+========================================================= */
+
+.uv-protection-note {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    max-width: 760px;
+
+    margin: 35px auto 0;
+
+    padding: 19px 22px;
+
+    background: #eaf7f0;
+
+    border: 1px solid #cfe8db;
+
+    border-radius: 16px;
+}
+
+
+.protection-note-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #3ca66a;
+
+    color: #ffffff;
+
+    font-weight: 800;
+}
+
+
+.uv-protection-note strong {
+
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #246442;
+
+    font-size: 14px;
+}
+
+
+.uv-protection-note p {
+
+    margin: 0;
+
+    color: #5f7d6b;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .uv-about-card {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding: 40px;
+    }
+
+
+    .uv-about-image {
+
+        min-height: 380px;
+
+        order: -1;
+    }
+
+
+    .uv-about-image img {
+
+        min-height: 380px;
+    }
+
+
+    .uv-impact-card {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding: 40px;
+    }
+
+
+    .uv-impact-image {
+
+        min-height: 350px;
+    }
+
+
+    .uv-impact-image img {
+
+        min-height: 350px;
+    }
+
+
+    .uv-category-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .uv-protection-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .uv-info-hero {
+
+        padding: 55px 0;
+    }
+
+
+    .uv-info-hero h1 {
+
+        font-size: 36px;
+    }
+
+
+    .uv-info-section {
+
+        padding: 55px 0;
+    }
+
+
+    .uv-info-heading h2 {
+
+        font-size: 29px;
+    }
+
+
+    .uv-about-card {
+
+        padding: 25px;
+
+        border-radius: 20px;
+    }
+
+
+    .uv-about-text h2 {
+
+        font-size: 30px;
+    }
+
+
+    .uv-about-image {
+
+        min-height: 300px;
+
+        border-radius: 18px;
+    }
+
+
+    .uv-about-image img {
+
+        min-height: 300px;
+    }
+
+
+    .uv-scale-card {
+
+        padding: 22px;
+
+        border-radius: 18px;
+    }
+
+
+    .uv-scale-bar {
+
+        grid-template-columns: 1fr;
+
+        min-height: auto;
+    }
+
+
+    .uv-scale-segment {
+
+        min-height: 58px;
+    }
+
+
+    .uv-category-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .uv-impact-card {
+
+        padding: 25px;
+
+        border-radius: 20px;
+    }
+
+
+    .uv-impact-text h2 {
+
+        font-size: 29px;
+    }
+
+
+    .uv-impact-image {
+
+        min-height: 300px;
+    }
+
+
+    .uv-impact-image img {
+
+        min-height: 300px;
+    }
+
+
+    .uv-protection-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .uv-protection-note {
+
+        align-items: flex-start;
+
+        margin-top: 25px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .uv-info-hero h1 {
+
+        font-size: 31px;
+    }
+
+
+    .uv-info-hero p {
+
+        font-size: 14px;
+    }
+
+
+    .uv-about-card {
+
+        padding: 20px;
+    }
+
+
+    .uv-about-text > p {
+
+        font-size: 14px;
+
+        line-height: 1.7;
+    }
+
+
+    .uv-about-highlight {
+
+        align-items: flex-start;
+    }
+
+
+    .uv-image-caption {
+
+        left: 12px;
+
+        right: 12px;
+
+        bottom: 12px;
+    }
+
+
+    .uv-scale-header {
+
+        align-items: flex-start;
+    }
+
+
+    .uv-scale-symbol {
+
+        width: 44px;
+
+        height: 44px;
+    }
+
+}

@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profil - UV Index Sumatera Utara</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS UTAMA -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- CSS PROFIL -->
+    <link rel="stylesheet" href="../css/profil.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="main-header">
+
+        <div class="header-container">
+
+            <a href="../index.html" class="brand">
+
+                <img
+                    src="../assets/logo/logo-bmkg.png"
+                    alt="Logo BMKG"
+                    class="brand-logo"
+                >
+
+                <div class="brand-text">
+
+                    <span class="brand-title">
+                        UV INDEX
+                    </span>
+
+                    <span class="brand-subtitle">
+                        SUMATERA UTARA
+                    </span>
+
+                </div>
+
+            </a>
+
+            <button
+    type="button"
+    class="mobile-menu-button"
+    id="mobile-menu-button"
+    aria-label="Buka menu"
+    aria-expanded="false"
+>
+    ☰
+</button>
+
+
+            <nav class="main-nav">
+
+                <a
+                    href="../index.html"
+                    class="nav-link"
+                >
+                    Beranda
+                </a>
+
+
+                <a
+                    href="peta_uv.html"
+                    class="nav-link"
+                >
+                    Peta UV
+                </a>
+
+
+                <div class="nav-dropdown">
+
+                    <button
+                        type="button"
+                        class="nav-link dropdown-toggle"
+                    >
+                        Informasi UV
+
+                        <span class="dropdown-icon">
+                            ▾
+                        </span>
+                    </button>
+
+
+                    <div class="dropdown-menu">
+
+                        <a href="informasi_uv.html#apa-itu-uv">
+                            Apa Itu UV?
+                        </a>
+
+                        <a href="informasi_uv.html#indeks-uv">
+                            Indeks UV
+                        </a>
+
+                        <a href="informasi_uv.html#kategori-uv">
+                            Kategori UV
+                        </a>
+
+                        <a href="informasi_uv.html#dampak-uv">
+                            Dampak Paparan UV
+                        </a>
+
+                        <a href="informasi_uv.html#perlindungan">
+                            Tips Perlindungan
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="nav-dropdown">
+
+                    <button
+                        type="button"
+                        class="nav-link dropdown-toggle active"
+                    >
+                        Profil
+
+                        <span class="dropdown-icon">
+                            ▾
+                        </span>
+                    </button>
+
+
+                    <div class="dropdown-menu">
+
+                        <a href="#tentang-sistem">
+                            Tentang Sistem
+                        </a>
+
+                        <a href="#tujuan">
+                            Tujuan
+                        </a>
+
+                        <a href="#sumber-data">
+                            Sumber Data
+                        </a>
+
+                        <a href="#metodologi">
+                            Metodologi
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+
+            <div class="header-search">
+
+                <span class="search-icon">
+                    ⌕
+                </span>
+
+                <input
+                    type="text"
+                    id="city-search"
+                    placeholder="Cari kota..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="profile-page">
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="profile-hero">
+
+            <div class="section-container profile-hero-grid">
+
+
+                <div class="profile-hero-content">
+
+                    <span class="section-label">
+                        PROFIL SISTEM
+                    </span>
+
+                    <h1>
+                        Mengenal Sistem
+                        <span>UV Index</span>
+                        Sumatera Utara
+                    </h1>
+
+                    <p>
+                        Sistem informasi dan visualisasi yang dirancang
+                        untuk membantu masyarakat memahami kondisi
+                        indeks ultraviolet di wilayah Sumatera Utara
+                        berdasarkan waktu dan lokasi.
+                    </p>
+
+
+                    <div class="profile-hero-badges">
+
+                        <span>
+                            
+                        </span>
+
+                        <span>
+                            
+                        </span>
+
+                        <span>
+                            
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-hero-visual">
+
+                    <div class="profile-orbit orbit-one"></div>
+
+                    <div class="profile-orbit orbit-two"></div>
+
+                    <div class="profile-sun">
+
+                        <div class="profile-sun-core">
+                            UV
+                        </div>
+
+                    </div>
+
+                    <div class="profile-floating-card card-top">
+                        <strong>UV Index</strong>
+                        <span>Informasi ultraviolet</span>
+                    </div>
+
+                    <div class="profile-floating-card card-bottom">
+                        <strong>Sumatera Utara</strong>
+                        <span>Visualisasi wilayah</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             TENTANG SISTEM
+        ================================================== -->
+
+        <section
+            class="profile-section"
+            id="tentang-sistem"
+        >
+
+            <div class="section-container">
+
+
+                <div class="profile-section-heading">
+
+                    <span class="section-label">
+                        TENTANG SISTEM
+                    </span>
+
+                    <h2>
+                        Sistem Informasi UV Index
+                    </h2>
+
+                    <p>
+                        Mengenal fungsi dan peran sistem dalam
+                        menyajikan informasi indeks ultraviolet.
+                    </p>
+
+                </div>
+
+
+                <div class="about-system-grid">
+
+
+                    <div class="about-main-card">
+
+                        <div class="about-icon">
+                            ☀
+                        </div>
+
+                        <h3>
+                            Apa yang dilakukan sistem ini?
+                        </h3>
+
+                        <p>
+                            Sistem ini menyajikan informasi indeks
+                            ultraviolet dalam bentuk yang lebih mudah
+                            dipahami melalui visualisasi peta,
+                            informasi waktu, lokasi, serta kategori
+                            tingkat UV.
+                        </p>
+
+                        <p>
+                            Pengguna dapat melihat kondisi UV di
+                            wilayah Sumatera Utara dan memahami
+                            tingkat paparan berdasarkan waktu
+                            pengamatan.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-feature-list">
+
+
+                        <div class="about-feature">
+
+                            <span class="feature-icon blue">
+                                ◉
+                            </span>
+
+                            <div>
+
+                                <h3>
+                                    Visualisasi Peta
+                                </h3>
+
+                                <p>
+                                    Menampilkan kondisi UV secara
+                                    visual berdasarkan wilayah.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-feature">
+
+                            <span class="feature-icon green">
+                                ◷
+                            </span>
+
+                            <div>
+
+                                <h3>
+                                    Informasi Waktu
+                                </h3>
+
+                                <p>
+                                    Data dapat diamati berdasarkan
+                                    waktu pengamatan.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-feature">
+
+                            <span class="feature-icon yellow">
+                                ◎
+                            </span>
+
+                            <div>
+
+                                <h3>
+                                    Kategori UV
+                                </h3>
+
+                                <p>
+                                    Nilai UV disajikan berdasarkan
+                                    kategori tingkat risiko.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             TUJUAN
+        ================================================== -->
+
+        <section
+            class="profile-section profile-section-soft"
+            id="tujuan"
+        >
+
+            <div class="section-container">
+
+
+                <div class="profile-section-heading center">
+
+                    <span class="section-label">
+                        TUJUAN
+                    </span>
+
+                    <h2>
+                        Mengapa Sistem Ini Dibuat?
+                    </h2>
+
+                    <p>
+                        Sistem dirancang untuk membuat informasi
+                        ultraviolet lebih mudah diakses dan dipahami.
+                    </p>
+
+                </div>
+
+
+                <div class="purpose-grid">
+
+
+                    <div class="purpose-card">
+
+                        <div class="purpose-number">
+                            01
+                        </div>
+
+                        <div class="purpose-icon">
+                            ◉
+                        </div>
+
+                        <h3>
+                            Informasi Mudah Diakses
+                        </h3>
+
+                        <p>
+                            Membantu pengguna memperoleh informasi
+                            indeks UV dengan tampilan yang sederhana
+                            dan mudah dipahami.
+                        </p>
+
+                    </div>
+
+
+                    <div class="purpose-card">
+
+                        <div class="purpose-number">
+                            02
+                        </div>
+
+                        <div class="purpose-icon">
+                            ◇
+                        </div>
+
+                        <h3>
+                            Visualisasi Data
+                        </h3>
+
+                        <p>
+                            Mengubah data UV menjadi visualisasi
+                            sehingga kondisi ultraviolet lebih mudah
+                            dipahami secara geografis.
+                        </p>
+
+                    </div>
+
+
+                    <div class="purpose-card">
+
+                        <div class="purpose-number">
+                            03
+                        </div>
+
+                        <div class="purpose-icon">
+                            ☀
+                        </div>
+
+                        <h3>
+                            Meningkatkan Kesadaran
+                        </h3>
+
+                        <p>
+                            Memberikan pemahaman mengenai tingkat
+                            paparan UV dan pentingnya perlindungan
+                            terhadap radiasi ultraviolet.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SUMBER DATA
+        ================================================== -->
+
+        <section
+            class="profile-section"
+            id="sumber-data"
+        >
+
+            <div class="section-container">
+
+
+                <div class="profile-section-heading">
+
+                    <span class="section-label">
+                        SUMBER DATA
+                    </span>
+
+                    <h2>
+                        Data yang Digunakan
+                    </h2>
+
+                    <p>
+                        Sistem memanfaatkan sumber data dan referensi
+                        resmi untuk mendukung penyajian informasi UV.
+                    </p>
+
+                </div>
+
+
+                <div class="source-grid">
+
+
+                    <div class="source-card">
+
+                        <div class="source-card-top">
+
+                            <span class="source-icon">
+                                ◈
+                            </span>
+
+                            <span class="source-tag">
+                                DATA
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            CAMS
+                        </h3>
+
+                        <p>
+                            Data komposisi atmosfer dari Copernicus
+                            Atmosphere Monitoring Service yang digunakan
+                            sebagai sumber data ultraviolet.
+                        </p>
+
+                        <a
+                            href="https://ads.atmosphere.copernicus.eu/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="source-link"
+                        >
+                            Sumber resmi CAMS →
+                        </a>
+
+                    </div>
+
+
+                    <div class="source-card">
+
+                        <div class="source-card-top">
+
+                            <span class="source-icon">
+                                ☀
+                            </span>
+
+                            <span class="source-tag">
+                                REFERENSI
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            BMKG
+                        </h3>
+
+                        <p>
+                            Badan Meteorologi, Klimatologi, dan Geofisika
+                            sebagai referensi informasi meteorologi dan
+                            klimatologi di Indonesia.
+                        </p>
+
+                        <a
+                            href="https://www.bmkg.go.id/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="source-link"
+                        >
+                            Situs resmi BMKG →
+                        </a>
+
+                    </div>
+
+
+                    <div class="source-card">
+
+                        <div class="source-card-top">
+
+                            <span class="source-icon">
+                                +
+                            </span>
+
+                            <span class="source-tag">
+                                REFERENSI
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            WHO
+                        </h3>
+
+                        <p>
+                            Referensi mengenai indeks ultraviolet dan
+                            perlindungan terhadap paparan radiasi
+                            ultraviolet.
+                        </p>
+
+                        <a
+                            href="https://www.who.int/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="source-link"
+                        >
+                            Situs resmi WHO →
+                        </a>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             METODOLOGI
+        ================================================== -->
+
+        <section
+            class="profile-section methodology-section"
+            id="metodologi"
+        >
+
+            <div class="section-container">
+
+
+                <div class="profile-section-heading center">
+
+                    <span class="section-label">
+                        METODOLOGI
+                    </span>
+
+                    <h2>
+                        Bagaimana Data UV Diproses?
+                    </h2>
+
+                    <p>
+                        Data diproses melalui beberapa tahapan sebelum
+                        ditampilkan kepada pengguna.
+                    </p>
+
+                </div>
+
+
+                <div class="methodology-flow">
+
+
+                    <div class="method-step">
+
+                        <span class="method-number">
+                            01
+                        </span>
+
+                        <div class="method-icon">
+                            ↓
+                        </div>
+
+                        <h3>
+                            Data UV
+                        </h3>
+
+                        <p>
+                            Data ultraviolet diperoleh dari sumber
+                            data atmosfer yang digunakan sistem.
+                        </p>
+
+                    </div>
+
+
+                    <div class="method-line"></div>
+
+
+                    <div class="method-step">
+
+                        <span class="method-number">
+                            02
+                        </span>
+
+                        <div class="method-icon">
+                            ◈
+                        </div>
+
+                        <h3>
+                            Pengolahan
+                        </h3>
+
+                        <p>
+                            Data diproses dan disiapkan berdasarkan
+                            waktu serta koordinat wilayah.
+                        </p>
+
+                    </div>
+
+
+                    <div class="method-line"></div>
+
+
+                    <div class="method-step">
+
+                        <span class="method-number">
+                            03
+                        </span>
+
+                        <div class="method-icon">
+                            ◎
+                        </div>
+
+                        <h3>
+                            UV Index
+                        </h3>
+
+                        <p>
+                            Nilai ultraviolet dikonversi menjadi
+                            indeks UV untuk ditampilkan.
+                        </p>
+
+                    </div>
+
+
+                    <div class="method-line"></div>
+
+
+                    <div class="method-step">
+
+                        <span class="method-number">
+                            04
+                        </span>
+
+                        <div class="method-icon">
+                            ⌖
+                        </div>
+
+                        <h3>
+                            Visualisasi
+                        </h3>
+
+                        <p>
+                            Hasil pengolahan divisualisasikan dalam
+                            bentuk peta dan informasi interaktif.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="method-note">
+
+                    <span>
+                        i
+                    </span>
+
+                    <p>
+                        Informasi yang ditampilkan pada sistem
+                        digunakan sebagai media visualisasi dan
+                        edukasi mengenai kondisi indeks ultraviolet.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="main-footer">
+
+
+        <div class="footer-container">
+
+
+            <div class="footer-brand">
+
+                <strong>
+                    UV Index Sumatera Utara
+                </strong>
+
+                <p>
+
+                    Sistem informasi dan visualisasi
+                    indeks ultraviolet wilayah Sumatera Utara.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Beranda
+                </a>
+
+                <a href="pages/peta_uv.html">
+                    Peta UV
+                </a>
+
+                <a href="pages/informasi_uv.html">
+                    Informasi UV
+                </a>
+
+                <a href="pages/profil.html">
+                    Profil
+                </a>
+
+            </div>
+
+            <div class="footer-social">
+
+    <h4>Media Sosial</h4>
+
+    <div class="footer-social-icons">
+
+        <a
+            href="https://youtube.com/@staklimsumut?si=hMOFY594VXYpDjOr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+        >
+            <i class="bi bi-youtube"></i>
+        </a>
+
+        <a
+            href="https://www.facebook.com/share/1Daaansndo/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+        >
+            <i class="bi bi-facebook"></i>
+        </a>
+
+        <a
+            href="https://www.instagram.com/infoiklimsumut?igsi=M2hiNHd6N21xYXo2"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+        >
+            <i class="bi bi-instagram"></i>
+        </a>
+
+        <a
+            href="https://www.tiktok.com/@infoiklimsumut?_r=1&_t=ZS-99DlrnK4UvE"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+        >
+            <i class="bi bi-tiktok"></i>
+        </a>
+
+        <a
+            href="https://wa.me/6281361066183"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+        >
+            <i class="bi bi-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+            
+
+            <div class="footer-copy">
+
+                Stasiun Klimatologi Sumatera Utara. Hak Cipta Dilindungi © 2026
+
+            </div>
+
+
+        </div>
+
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../js/main.js"></script>
+
+</body>
+
+</html>

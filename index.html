@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UV Index Sumatera Utara</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="main-header">
+
+        <div class="header-container">
+
+
+            <!-- LOGO + NAMA WEBSITE -->
+
+            <a href="index.html" class="brand">
+
+                <img
+                    src="assets/logo/logo-bmkg.png"
+                    alt="Logo BMKG"
+                    class="brand-logo"
+                >
+
+                <div class="brand-text">
+
+                    <span class="brand-title">
+                        UV INDEX
+                    </span>
+
+                    <span class="brand-subtitle">
+                        SUMATERA UTARA
+                    </span>
+
+                </div>
+
+            </a>
+
+            <!-- MOBILE MENU BUTTON -->
+
+<button
+    type="button"
+    class="mobile-menu-button"
+    id="mobile-menu-button"
+    aria-label="Buka menu"
+    aria-expanded="false"
+>
+    ☰
+</button>
+
+            <!-- NAVIGATION -->
+
+            <nav class="main-nav">
+
+
+                <!-- BERANDA -->
+
+                <a
+                    href="index.html"
+                    class="nav-link active"
+                >
+                    Beranda
+                </a>
+
+
+
+                <!-- PETA UV -->
+
+                <a
+                    href="pages/peta_uv.html"
+                    class="nav-link"
+                >
+                    Peta UV
+                </a>
+
+
+
+                <!-- INFORMASI UV -->
+
+                <div class="nav-dropdown">
+
+                    <button
+                        type="button"
+                        class="nav-link dropdown-toggle"
+                    >
+
+                        Informasi UV
+
+                        <span class="dropdown-icon">
+                            ▾
+                        </span>
+
+                    </button>
+
+
+                    <div class="dropdown-menu">
+
+                        <a href="pages/informasi_uv.html#apa-itu-uv">
+                            Apa Itu UV?
+                        </a>
+
+                        <a href="pages/informasi_uv.html#indeks-uv">
+                            Indeks UV
+                        </a>
+
+                        <a href="pages/informasi_uv.html#kategori-uv">
+                            Kategori UV
+                        </a>
+
+                        <a href="pages/informasi_uv.html#dampak-uv">
+                            Dampak Paparan UV
+                        </a>
+
+                        <a href="pages/informasi_uv.html#perlindungan">
+                            Tips Perlindungan
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PROFIL -->
+
+                <div class="nav-dropdown">
+
+                    <button
+                        type="button"
+                        class="nav-link dropdown-toggle"
+                    >
+
+                        Profil
+
+                        <span class="dropdown-icon">
+                            ▾
+                        </span>
+
+                    </button>
+
+
+                    <div class="dropdown-menu">
+
+                        <a href="pages/profil.html#tentang-sistem">
+                            Tentang Sistem
+                        </a>
+
+                        <a href="pages/profil.html#tujuan">
+                            Tujuan
+                        </a>
+
+                        <a href="pages/profil.html#sumber-data">
+                            Sumber Data
+                        </a>
+
+                        <a href="pages/profil.html#metodologi">
+                            Metodologi
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+            </nav>
+
+
+
+            <!-- SEARCH -->
+
+            <div class="header-search">
+
+                <span class="search-icon">
+                    ⌕
+                </span>
+
+                <input
+                    type="text"
+                    id="city-search"
+                    placeholder="Cari kota..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main>
+
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="hero">
+
+
+            <!-- HERO TEXT -->
+
+            <div class="hero-content">
+
+
+                <div class="hero-badge">
+
+                    <span class="hero-dot"></span>
+
+                    INFORMASI UV SUMATERA UTARA
+
+                </div>
+
+
+
+                <h1>
+
+                    Kenali Kondisi
+
+                    <span>
+                        Indeks UV
+                    </span>
+
+                    di Sumatera Utara
+
+                </h1>
+
+
+
+                <p>
+
+                    Pantau kondisi indeks ultraviolet berdasarkan
+                    waktu dan lokasi melalui visualisasi peta
+                    interaktif Sumatera Utara.
+
+                </p>
+
+
+
+                <div class="hero-actions">
+
+
+                    <a
+                        href="pages/peta_uv.html"
+                        class="btn-primary"
+                    >
+
+                        Jelajahi Peta UV
+
+                        <span>
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <a
+                        href="pages/informasi_uv.html"
+                        class="btn-secondary"
+                    >
+
+                        Pelajari UV
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                 HERO VISUAL
+            ================================================== -->
+
+            <div class="hero-visual">
+
+
+                <!-- GLOW MATAHARI -->
+
+                <div class="sun-atmosphere"></div>
+
+
+
+                <!-- MATAHARI -->
+
+                <div class="modern-sun">
+
+                    <div class="sun-core"></div>
+
+                </div>
+
+
+
+                <!-- SINAR MATAHARI -->
+
+                <div class="sun-ray ray-top"></div>
+
+                <div class="sun-ray ray-top-right"></div>
+
+                <div class="sun-ray ray-right"></div>
+
+                <div class="sun-ray ray-bottom-right"></div>
+
+                <div class="sun-ray ray-bottom"></div>
+
+                <div class="sun-ray ray-bottom-left"></div>
+
+                <div class="sun-ray ray-left"></div>
+
+                <div class="sun-ray ray-top-left"></div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             PREVIEW PETA UV
+        ================================================== -->
+
+        <section class="map-preview-section">
+
+    <div class="section-container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                PEMANTAUAN UV
+            </span>
+
+            <h2>
+                Peta UV Sumatera Utara
+            </h2>
+
+            <p>
+                Lihat gambaran kondisi indeks UV
+                di wilayah Sumatera Utara berdasarkan
+                waktu pengamatan.
+            </p>
+
+        </div>
+
+
+        <!-- MAP PREVIEW -->
+
+        <div class="map-preview">
+
+            <img
+                src="assets/images/peta_preview.png"
+                alt="Preview Peta UV Sumatera Utara"
+                class="map-preview-image"
+            >
+
+
+            <div class="map-preview-overlay">
+
+                <div class="map-preview-content">
+
+                    <span class="map-preview-icon">
+                        ◉
+                    </span>
+
+                    <h3>
+                        Pantau Indeks UV
+                    </h3>
+
+                    <p>
+                        Lihat kondisi indeks UV
+                        Sumatera Utara secara lebih lengkap
+                        berdasarkan waktu dan lokasi.
+                    </p>
+
+                    <a
+                        href="pages/peta_uv.html"
+                        class="map-preview-button"
+                    >
+                        Lihat Peta UV →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- =================================================
+             INFORMASI SINGKAT
+        ================================================== -->
+
+        <section class="quick-info-section">
+
+
+            <div class="section-container">
+
+
+                <div class="section-heading center">
+
+
+                    <span class="section-label">
+                        INFORMASI UV
+                    </span>
+
+
+                    <h2>
+                        Kenali Indeks UV
+                    </h2>
+
+
+                    <p>
+
+                        Pahami tingkat radiasi ultraviolet dan
+                        langkah perlindungan yang dapat dilakukan.
+
+                    </p>
+
+
+                </div>
+
+
+
+                <div class="info-cards">
+
+
+                    <!-- CARD 1 -->
+
+                    <a
+                        href="pages/informasi_uv.html#apa-itu-uv"
+                        class="info-card"
+                    >
+
+                        <div class="info-icon blue">
+                            ☀
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Apa Itu UV?
+                            </h3>
+
+
+                            <p>
+
+                                Mengenal radiasi ultraviolet,
+                                sumbernya, dan pengaruhnya
+                                terhadap kehidupan.
+
+                            </p>
+
+                        </div>
+
+
+                        <span class="info-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <!-- CARD 2 -->
+
+                    <a
+                        href="pages/informasi_uv.html#indeks-uv"
+                        class="info-card"
+                    >
+
+                        <div class="info-icon green">
+                            ◎
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Indeks UV
+                            </h3>
+
+
+                            <p>
+
+                                Pelajari bagaimana indeks UV
+                                digunakan untuk menunjukkan
+                                tingkat paparan radiasi.
+
+                            </p>
+
+                        </div>
+
+
+                        <span class="info-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+
+                    <!-- CARD 3 -->
+
+                    <a
+                        href="pages/informasi_uv.html#perlindungan"
+                        class="info-card"
+                    >
+
+                        <div class="info-icon yellow">
+                            ✦
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Perlindungan UV
+                            </h3>
+
+
+                            <p>
+
+                                Ketahui langkah sederhana
+                                untuk melindungi diri dari
+                                paparan ultraviolet.
+
+                            </p>
+
+                        </div>
+
+
+                        <span class="info-arrow">
+                            →
+                        </span>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="main-footer">
+
+
+        <div class="footer-container">
+
+
+            <div class="footer-brand">
+
+                <strong>
+                    UV Index Sumatera Utara
+                </strong>
+
+                <p>
+
+                    Sistem informasi dan visualisasi
+                    indeks ultraviolet wilayah Sumatera Utara.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Beranda
+                </a>
+
+                <a href="pages/peta_uv.html">
+                    Peta UV
+                </a>
+
+                <a href="pages/informasi_uv.html">
+                    Informasi UV
+                </a>
+
+                <a href="pages/profil.html">
+                    Profil
+                </a>
+
+            </div>
+
+            <div class="footer-social">
+
+    <h4>Media Sosial</h4>
+
+    <div class="footer-social-icons">
+
+        <a
+            href="https://youtube.com/@staklimsumut?si=hMOFY594VXYpDjOr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+        >
+            <i class="bi bi-youtube"></i>
+        </a>
+
+        <a
+            href="https://www.facebook.com/share/1Daaansndo/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+        >
+            <i class="bi bi-facebook"></i>
+        </a>
+
+        <a
+            href="https://www.instagram.com/infoiklimsumut?igsi=M2hiNHd6N21xYXo2"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+        >
+            <i class="bi bi-instagram"></i>
+        </a>
+
+        <a
+            href="https://www.tiktok.com/@infoiklimsumut?_r=1&_t=ZS-99DlrnK4UvE"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+        >
+            <i class="bi bi-tiktok"></i>
+        </a>
+
+        <a
+            href="https://wa.me/6281361066183"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+        >
+            <i class="bi bi-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+            
+
+            <div class="footer-copy">
+
+                Stasiun Klimatologi Sumatera Utara. Hak Cipta Dilindungi © 2026
+
+            </div>
+
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/main.js"></script>
+
+
+</body>
+
+</html>

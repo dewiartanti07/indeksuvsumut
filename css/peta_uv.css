@@ -1,0 +1,912 @@
+/* =========================================================
+   PETA UV - CSS
+   Khusus halaman peta_uv.html
+   Header menggunakan style.css
+========================================================= */
+
+
+/* =========================================================
+   HALAMAN PETA UV
+========================================================= */
+
+.uv-map-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #f7fbfd;
+}
+
+
+/* =========================================================
+   HEADER JUDUL PETA
+========================================================= */
+
+.uv-map-header {
+    width: 100%;
+    padding: 70px 0 35px;
+    background: #ffffff;
+}
+
+.section-container {
+    width: min(1180px, 92%);
+    margin: 0 auto;
+}
+
+.section-label {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    color: #1683bd;
+}
+
+.uv-map-header h1 {
+    margin: 0;
+
+    font-size: 38px;
+    line-height: 1.2;
+
+    font-weight: 800;
+
+    color: #123b59;
+}
+
+.uv-map-header p {
+    max-width: 700px;
+
+    margin: 14px 0 0;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    color: #637887;
+}
+
+
+/* =========================================================
+   AREA PETA
+========================================================= */
+
+.uv-map-section {
+    width: 100%;
+    padding: 25px 0 80px;
+}
+
+.uv-map-wrapper {
+    position: relative;
+
+    width: 100%;
+    height: 600px;
+
+    overflow: hidden;
+
+    background: #eaf4f8;
+
+    border-radius: 22px;
+
+    border: 1px solid rgba(20, 110, 160, 0.10);
+
+    box-shadow:
+        0 12px 35px rgba(20, 80, 110, 0.10);
+
+    /*
+       PENTING:
+       Semua elemen Leaflet dibatasi
+       hanya di dalam area peta.
+    */
+    isolation: isolate;
+}
+
+
+/* =========================================================
+   LEAFLET MAP
+========================================================= */
+
+#uv-map {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    /*
+       Leaflet tidak boleh keluar dari
+       wrapper peta.
+    */
+    overflow: hidden;
+
+    border-radius: 22px;
+}
+
+
+/* =========================================================
+   LEAFLET CONTAINER
+========================================================= */
+
+#uv-map .leaflet-container {
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    /*
+       Batasi seluruh layer Leaflet
+       di dalam area map.
+    */
+    position: relative;
+}
+
+
+/* =========================================================
+   LEAFLET CONTROL
+========================================================= */
+
+/*
+   Kontrol zoom + / -
+   harus tetap menjadi bagian dari peta.
+*/
+
+#uv-map .leaflet-control-container {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 1000;
+}
+
+
+/*
+   Supaya kontrolnya tetap bisa diklik.
+*/
+
+#uv-map .leaflet-control {
+    pointer-events: auto;
+}
+
+
+/* =========================================================
+   ZOOM CONTROL
+========================================================= */
+
+#uv-map .leaflet-control-zoom {
+
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    z-index: 1000;
+
+    margin: 0 !important;
+
+    border: none !important;
+
+    border-radius: 9px !important;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 4px 14px rgba(0, 0, 0, 0.12) !important;
+}
+
+
+/*
+   Tombol + dan -
+*/
+
+#uv-map .leaflet-control-zoom a {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    color: #126da0 !important;
+
+    background: #ffffff;
+
+    border: none !important;
+
+    font-size: 20px;
+
+    line-height: 34px;
+
+    text-decoration: none;
+}
+
+
+/*
+   Garis antara + dan -
+*/
+
+#uv-map .leaflet-control-zoom a + a {
+
+    border-top: 1px solid #e5edf2 !important;
+}
+
+
+/*
+   Hover
+*/
+
+#uv-map .leaflet-control-zoom a:hover {
+
+    background: #eef8fc !important;
+
+    color: #0877bd !important;
+}
+
+
+/* =========================================================
+   LEAFLET ATTRIBUTION
+========================================================= */
+
+#uv-map .leaflet-control-attribution {
+
+    position: absolute;
+
+    right: 8px;
+    bottom: 6px;
+
+    z-index: 1000;
+
+    max-width: calc(100% - 20px);
+
+    font-size: 10px;
+
+    border-radius: 5px;
+
+    background: rgba(255, 255, 255, 0.85);
+}
+
+
+/* =========================================================
+   UV RASTER
+========================================================= */
+
+.uv-raster-canvas {
+    z-index: 400;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   LEGEND UV
+========================================================= */
+
+.uv-legend {
+
+    position: absolute;
+
+    bottom: 20px;
+    right: 20px;
+
+    /*
+       Legend berada di dalam wrapper.
+    */
+    z-index: 1100;
+
+    min-width: 165px;
+
+    padding: 14px 16px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border: 1px solid #e1e8ee;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.10);
+
+    font-size: 12px;
+
+    color: #29445a;
+
+    /*
+       Pastikan legend tidak ikut
+       memengaruhi scroll halaman.
+    */
+    pointer-events: none;
+}
+
+
+.uv-legend-title {
+
+    margin-bottom: 10px;
+
+    color: #123b5d;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+.uv-legend-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 7px;
+}
+
+
+.uv-legend-item:last-child {
+
+    margin-bottom: 0;
+}
+
+
+.uv-legend-color {
+
+    width: 18px;
+
+    height: 12px;
+
+    flex-shrink: 0;
+
+    border-radius: 3px;
+}
+
+
+/* =========================================================
+   WARNA KATEGORI UV
+========================================================= */
+
+.uv-low {
+    background: #4CAF50;
+}
+
+.uv-moderate {
+    background: #FDD835;
+}
+
+.uv-high {
+    background: #FB8C00;
+}
+
+.uv-very-high {
+    background: #E53935;
+}
+
+.uv-extreme {
+    background: #8E24AA;
+}
+
+
+/* =========================================================
+   KONTROL WAKTU UV
+========================================================= */
+
+.uv-time-control {
+
+    margin-top: 20px;
+
+    padding: 22px 26px;
+
+    background: #ffffff;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+
+.uv-time-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 18px;
+}
+
+
+.uv-time-label {
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    color: #123b5d;
+}
+
+
+.uv-time-display {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #0877bd;
+}
+
+
+/* =========================================================
+   SLIDER
+========================================================= */
+
+#uv-time-slider {
+
+    width: 100%;
+
+    cursor: pointer;
+}
+
+
+.uv-time-range {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 7px;
+
+    font-size: 12px;
+
+    color: #777;
+}
+
+
+/* =========================================================
+   PILIHAN TANGGAL UV
+========================================================= */
+
+.uv-date-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+
+.uv-date-select {
+
+    min-width: 220px;
+
+    padding: 9px 38px 9px 13px;
+
+    border: 1px solid #d8e3eb;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #123b5d;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    outline: none;
+}
+
+
+.uv-date-select:focus {
+
+    border-color: #0877bd;
+
+    box-shadow:
+        0 0 0 3px rgba(
+            8,
+            119,
+            189,
+            0.10
+        );
+}
+
+
+/* =========================================================
+   TOMBOL ANIMASI UV
+========================================================= */
+
+.uv-animation-control {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 18px;
+}
+
+
+.uv-play-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    min-width: 110px;
+
+    padding: 9px 18px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #0877bd;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+.uv-play-button:hover {
+
+    opacity: 0.9;
+
+    transform: translateY(-1px);
+}
+
+
+.uv-play-button:active {
+
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   CARD INFORMASI UV
+========================================================= */
+
+.uv-selected-info {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 28px;
+
+    margin-top: 28px;
+
+    margin-bottom: 40px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.uv-info-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 24px;
+
+    min-height: 180px;
+
+    padding: 28px 36px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe7ee;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 8px 24px rgba(20, 60, 90, 0.08);
+}
+
+
+/* =========================================================
+   CARD UV INDEX
+========================================================= */
+
+.uv-index-card {
+
+    border-color: #f1d98b;
+
+    background: #fffdf7;
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.uv-info-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 88px;
+
+    height: 88px;
+
+    flex-shrink: 0;
+
+    border-radius: 22px;
+
+    background: #fff2c7;
+
+    font-size: 38px;
+}
+
+
+.location-icon {
+
+    background: #e5f5ef;
+}
+
+
+.time-icon {
+
+    background: #e5f2fc;
+}
+
+
+/* =========================================================
+   ISI CARD
+========================================================= */
+
+.uv-info-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.uv-info-label {
+
+    margin-bottom: 8px;
+
+    color: #607995;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   NILAI UV
+========================================================= */
+
+.uv-info-value {
+
+    color: #d99b00;
+
+    font-size: 48px;
+
+    line-height: 1;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   KATEGORI
+========================================================= */
+
+.uv-info-category {
+
+    margin-top: 10px;
+
+    color: #e66f00;
+
+    font-size: 18px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   LOKASI
+========================================================= */
+
+.uv-info-location {
+
+    color: #123b5d;
+
+    font-size: 30px;
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+
+.uv-info-subtitle {
+
+    margin-top: 6px;
+
+    color: #6d84a0;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   VALID TIME
+========================================================= */
+
+.uv-info-time {
+
+    color: #123b5d;
+
+    font-size: 28px;
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+
+.uv-info-date {
+
+    margin-top: 7px;
+
+    color: #6d84a0;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .uv-map-header {
+        padding-top: 55px;
+    }
+
+    .uv-map-header h1 {
+        font-size: 32px;
+    }
+
+    .uv-map-wrapper {
+        height: 520px;
+    }
+
+    .uv-selected-info {
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .uv-map-header {
+        padding: 45px 0 25px;
+    }
+
+    .uv-map-header h1 {
+        font-size: 28px;
+    }
+
+    .uv-map-header p {
+        font-size: 14px;
+    }
+
+    .uv-map-section {
+        padding-top: 15px;
+    }
+
+    .uv-map-wrapper {
+        height: 450px;
+
+        border-radius: 16px;
+    }
+
+    #uv-map,
+    #uv-map .leaflet-container {
+        border-radius: 16px;
+    }
+
+    #uv-map .leaflet-control-zoom {
+        top: 12px;
+        left: 12px;
+    }
+
+    .uv-legend {
+        right: 12px;
+        bottom: 12px;
+
+        min-width: 150px;
+
+        padding: 12px 13px;
+    }
+
+    .uv-info-card {
+
+        padding: 22px;
+
+        gap: 18px;
+
+    }
+
+
+    .uv-info-icon {
+
+        width: 70px;
+
+        height: 70px;
+
+        font-size: 30px;
+
+    }
+
+
+    .uv-info-value {
+
+        font-size: 40px;
+
+    }
+
+
+    .uv-info-location {
+
+        font-size: 25px;
+
+    }
+
+
+    .uv-info-time {
+
+        font-size: 23px;
+
+    }
+
+}

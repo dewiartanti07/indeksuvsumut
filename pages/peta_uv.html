@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Peta UV | UV Index Sumatera Utara</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- CSS utama -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- CSS khusus Peta UV -->
+    <link rel="stylesheet" href="../css/peta_uv.css">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+
+<body class="peta-uv-page">
+
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="main-header">
+
+        <div class="header-container">
+
+
+            <!-- LOGO + NAMA WEBSITE -->
+
+            <a href="../index.html" class="brand">
+
+                <img
+                    src="../assets/logo/logo-bmkg.png"
+                    alt="Logo BMKG"
+                    class="brand-logo"
+                >
+
+                <div class="brand-text">
+
+                    <span class="brand-title">
+                        UV INDEX
+                    </span>
+
+                    <span class="brand-subtitle">
+                        SUMATERA UTARA
+                    </span>
+
+                </div>
+
+            </a>
+
+            <button
+    type="button"
+    class="mobile-menu-button"
+    id="mobile-menu-button"
+    aria-label="Buka menu"
+    aria-expanded="false"
+>
+    ☰
+</button>
+
+
+            <!-- NAVIGATION -->
+
+            <nav class="main-nav">
+
+
+                <!-- BERANDA -->
+
+                <a
+                    href="../index.html"
+                    class="nav-link"
+                >
+                    Beranda
+                </a>
+
+
+                <!-- PETA UV -->
+
+                <a
+                    href="peta_uv.html"
+                    class="nav-link active"
+                >
+                    Peta UV
+                </a>
+
+
+                <!-- INFORMASI UV -->
+
+                <div class="nav-dropdown">
+
+                    <button
+                        type="button"
+                        class="nav-link dropdown-toggle"
+                    >
+
+                        Informasi UV
+
+                        <span class="dropdown-icon">
+                            ▾
+                        </span>
+
+                    </button>
+
+
+                    <div class="dropdown-menu">
+
+                        <a href="informasi_uv.html#apa-itu-uv">
+                            Apa Itu UV?
+                        </a>
+
+                        <a href="informasi_uv.html#indeks-uv">
+                            Indeks UV
+                        </a>
+
+                        <a href="informasi_uv.html#kategori-uv">
+                            Kategori UV
+                        </a>
+
+                        <a href="informasi_uv.html#dampak-uv">
+                            Dampak Paparan UV
+                        </a>
+
+                        <a href="informasi_uv.html#perlindungan">
+                            Tips Perlindungan
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROFIL -->
+
+                <div class="nav-dropdown">
+
+                    <button
+                        type="button"
+                        class="nav-link dropdown-toggle"
+                    >
+
+                        Profil
+
+                        <span class="dropdown-icon">
+                            ▾
+                        </span>
+
+                    </button>
+
+
+                    <div class="dropdown-menu">
+
+                        <a href="profil.html#tentang-sistem">
+                            Tentang Sistem
+                        </a>
+
+                        <a href="profil.html#tujuan">
+                            Tujuan
+                        </a>
+
+                        <a href="profil.html#sumber-data">
+                            Sumber Data
+                        </a>
+
+                        <a href="profil.html#metodologi">
+                            Metodologi
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SEARCH -->
+
+            <div class="header-search">
+
+                <span class="search-icon">
+                    ⌕
+                </span>
+
+                <input
+                    type="text"
+                    id="city-search"
+                    placeholder="Cari kota..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main class="uv-map-page">
+
+
+        <!-- =================================================
+             JUDUL HALAMAN
+        ================================================== -->
+
+        <section class="uv-map-header">
+
+            <div class="section-container">
+
+                <span class="section-label">
+                    PEMANTAUAN UV
+                </span>
+
+                <h1>
+                    Peta UV Sumatera Utara
+                </h1>
+
+                <p>
+                    Pantau kondisi indeks ultraviolet di wilayah
+                    Sumatera Utara berdasarkan waktu pengamatan.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             AREA PETA
+        ================================================== -->
+
+        <section class="uv-map-section">
+
+            <div class="section-container">
+
+                <div class="uv-map-wrapper">
+
+    <div id="uv-map"></div>
+
+    <div class="uv-legend">
+
+    <div class="uv-legend-title">
+        Indeks UV
+    </div>
+
+    <div class="uv-legend-item">
+        <span class="uv-legend-color uv-low"></span>
+        <span>Rendah (0–2)</span>
+    </div>
+
+    <div class="uv-legend-item">
+        <span class="uv-legend-color uv-moderate"></span>
+        <span>Sedang (3–5)</span>
+    </div>
+
+    <div class="uv-legend-item">
+        <span class="uv-legend-color uv-high"></span>
+        <span>Tinggi (6–7)</span>
+    </div>
+
+    <div class="uv-legend-item">
+        <span class="uv-legend-color uv-very-high"></span>
+        <span>Sangat Tinggi (8–10)</span>
+    </div>
+
+    <div class="uv-legend-item">
+        <span class="uv-legend-color uv-extreme"></span>
+        <span>Ekstrem (≥11)</span>
+    </div>
+
+</div>
+
+</div>
+
+
+<!-- =====================================================
+     KONTROL TANGGAL DAN WAKTU UV
+====================================================== -->
+
+<div class="uv-time-control">
+
+    <!-- TANGGAL -->
+
+    <div class="uv-date-row">
+
+        <span class="uv-time-label">
+            Tanggal
+        </span>
+
+        <select
+            id="uv-date-select"
+            class="uv-date-select"
+        >
+            <option value="">
+                Memuat tanggal...
+            </option>
+        </select>
+
+    </div>
+
+
+    <!-- WAKTU -->
+
+    <div class="uv-time-header">
+
+        <span class="uv-time-label">
+            Waktu UV
+        </span>
+
+        <span
+            id="uv-time-display"
+            class="uv-time-display"
+        >
+            06 Januari 2026 • 07:00 WIB
+        </span>
+
+    </div>
+
+
+    <input
+        type="range"
+        id="uv-time-slider"
+        min="0"
+        max="0"
+        value="0"
+        step="1"
+    >
+
+
+    <div class="uv-time-range">
+
+        <span id="uv-start-time">
+            07:00
+        </span>
+
+        <span id="uv-end-time">
+            18:00
+        </span>
+
+    </div>
+
+    <div class="uv-animation-control">
+
+    <button
+        type="button"
+        id="uv-play-button"
+        class="uv-play-button"
+    >
+        ▶
+        <span>Putar</span>
+    </button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================================
+     CARD INFORMASI UV
+====================================================== -->
+
+<section class="uv-selected-info" id="uv-selected-info">
+
+    <!-- UV INDEX -->
+    <div class="uv-info-card uv-index-card">
+
+        <div class="uv-info-icon">
+            ☀️
+        </div>
+
+        <div class="uv-info-content">
+
+            <span class="uv-info-label">
+                UV INDEX
+            </span>
+
+            <strong
+                class="uv-info-value"
+                id="selected-uv-value"
+            >
+                8.2
+            </strong>
+
+            <span
+                class="uv-info-category"
+                id="selected-uv-category"
+            >
+                Sangat Tinggi
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- LOKASI -->
+    <div class="uv-info-card">
+
+        <div class="uv-info-icon location-icon">
+            📍
+        </div>
+
+        <div class="uv-info-content">
+
+            <span class="uv-info-label">
+                LOKASI
+            </span>
+
+            <strong
+                class="uv-info-location"
+                id="selected-location"
+            >
+                Medan
+            </strong>
+
+            <span class="uv-info-subtitle">
+                Sumatera Utara
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- VALID TIME -->
+    <div class="uv-info-card">
+
+        <div class="uv-info-icon time-icon">
+            🕐
+        </div>
+
+        <div class="uv-info-content">
+
+            <span class="uv-info-label">
+                VALID TIME
+            </span>
+
+            <strong
+                class="uv-info-time"
+                id="selected-time"
+            >
+                07:00 WIB
+            </strong>
+
+            <span
+                class="uv-info-date"
+                id="selected-date"
+            >
+                6 Januari 2026
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================== -->
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="main-footer">
+
+
+        <div class="footer-container">
+
+
+            <div class="footer-brand">
+
+                <strong>
+                    UV Index Sumatera Utara
+                </strong>
+
+                <p>
+
+                    Sistem informasi dan visualisasi
+                    indeks ultraviolet wilayah Sumatera Utara.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-links">
+
+                <a href="index.html">
+                    Beranda
+                </a>
+
+                <a href="pages/peta_uv.html">
+                    Peta UV
+                </a>
+
+                <a href="pages/informasi_uv.html">
+                    Informasi UV
+                </a>
+
+                <a href="pages/profil.html">
+                    Profil
+                </a>
+
+            </div>
+
+            <div class="footer-social">
+
+    <h4>Media Sosial</h4>
+
+    <div class="footer-social-icons">
+
+        <a
+            href="https://youtube.com/@staklimsumut?si=hMOFY594VXYpDjOr"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+        >
+            <i class="bi bi-youtube"></i>
+        </a>
+
+        <a
+            href="https://www.facebook.com/share/1Daaansndo/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+        >
+            <i class="bi bi-facebook"></i>
+        </a>
+
+        <a
+            href="https://www.instagram.com/infoiklimsumut?igsi=M2hiNHd6N21xYXo2"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+        >
+            <i class="bi bi-instagram"></i>
+        </a>
+
+        <a
+            href="https://www.tiktok.com/@infoiklimsumut?_r=1&_t=ZS-99DlrnK4UvE"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+        >
+            <i class="bi bi-tiktok"></i>
+        </a>
+
+        <a
+            href="https://wa.me/6281361066183"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+        >
+            <i class="bi bi-whatsapp"></i>
+        </a>
+
+    </div>
+
+</div>
+            
+
+            <div class="footer-copy">
+
+                Stasiun Klimatologi Sumatera Utara. Hak Cipta Dilindungi © 2026
+
+            </div>
+
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <!-- Leaflet JS -->
+
+    <script
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <!-- JS utama -->
+
+    <script src="../js/main.js"></script>
+
+
+    <!-- JS khusus Peta UV -->
+
+    <script src="../js/peta_uv.js"></script>
+
+
+</body>
+
+</html>
